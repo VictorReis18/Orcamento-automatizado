@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Orçamento automatizado</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>ORÇAMENTO AUTOMÁTICO</h2>
+    <div class="container">
+      <div class="formulario">
+        <form id="formulario">
+          <label>
+            Quantidade de andares (iniciando no primeiro produto):
+            <input type="number" id="andares" required />
+          </label>
+
+          <label>
+            Calefator ou churrasqueira?:
+            <select id="tipo">
+              <option value="calefator">Calefator</option>
+              <option value="churrasqueira">Churrasqueira</option>
+            </select>
+          </label>
+
+          <label>
+            Quantidade de produtos:
+            <input type="number" id="produtos" required />
+          </label>
+
+          <label>
+            Instalação coletiva:
+            <select id="intalColetiva">
+              <option value="true">Sim</option>
+              <option value="false">Não</option>
+            </select>
+          </label>
+
+          <label>
+            Altura equidistante (mm):
+            <input type="number" id="equidistante" required />
+          </label>
+
+          <label>
+            Altura do do piso do primeiro produto até a cobertura (m):
+            <input type="number" id="alturaPredio" required />
+          </label>
+
+          <label>
+            Largura Shaft (mm):
+            <input type="number" id="larguraShaft" required />
+          </label>
+
+          <label>
+            Altura shaft (mm):
+            <input type="number" id="alturaShaft" required />
+          </label>
+
+          <label>
+            Diâmetro do cano principal (mm):
+            <input type="number" id="diametroPrinc" required />
+          </label>
+
+          <button type="button" onclick="enviar()">ESTIMAR</button>
+        </form>
+      </div>
+      <div class="resultado" id="resultado"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+  <footer><p>© 2025 Metávila — Desenvolvido por Victor Reis.</p></footer>
+</html>
